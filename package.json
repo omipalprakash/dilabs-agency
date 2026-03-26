@@ -1,0 +1,40 @@
+{
+  "name": "dilabs-nextjs",
+  "version": "1.4",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.1.0",
+    "animate.css": "^4.1.1",
+    "bootstrap": "^5.3.8",
+    "next": "16.0.1",
+    "react": "^19.2.0",
+    "react-circular-progressbar": "^2.2.0",
+    "react-countup": "^6.5.3",
+    "react-dom": "^19.2.0",
+    "react-intersection-observer": "^10.0.0",
+    "react-modal-video": "^2.0.2",
+    "react-paginate": "^8.3.0",
+    "react-photo-view": "^1.2.6",
+    "react-player": "^3.3.3",
+    "react-simple-scroll-up": "^0.2.3",
+    "react-toastify": "11.0.5",
+    "swiper": "^12.0.3"
+  },
+  "devDependencies": {
+    "@types/bootstrap": "^5.2.10",
+    "@types/node": "^24.9.2",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "@types/react-modal-video": "^1.2.3",
+    "babel-plugin-react-compiler": "^1.0.0",
+    "eslint": "^9.38.0",
+    "eslint-config-next": "16.0.1",
+    "typescript": "^5.9.3"
+  }
+}
